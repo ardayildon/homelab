@@ -22,7 +22,9 @@ _TODO_
 See [docs/network.md](docs/network.md).
 
 ## Isolation tests
-_TODO_
+- [ ] Target cannot reach the internet
+- [ ] Kali can reach the target on labnet
+- [ ] Host cannot reach the target
 
 ## Snapshot policy
 See [docs/snapshot-policy.md](docs/snapshot-policy.md).
